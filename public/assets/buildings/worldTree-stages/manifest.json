@@ -1,0 +1,107 @@
+{
+  "source": "output/imagegen/plant-city-towers-transparent.png",
+  "canvas": {
+    "width": 463,
+    "height": 874,
+    "centerX": 231,
+    "baseY": 727
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "path": "public/assets/buildings/worldTree-stages/worldTree-stage-1.png",
+      "sourceBox": {
+        "x": 30,
+        "y": 555,
+        "width": 308,
+        "height": 318
+      },
+      "sourceAnchor": {
+        "x": 183.5,
+        "y": 872
+      },
+      "renderMetrics": {
+        "baseWidth": 308,
+        "centerX": 231,
+        "baseY": 776,
+        "scaleRatioVsStage4": 1.5032
+      },
+      "paste": {
+        "x": 78,
+        "y": 556
+      }
+    },
+    {
+      "stage": 2,
+      "path": "public/assets/buildings/worldTree-stages/worldTree-stage-2.png",
+      "sourceBox": {
+        "x": 399,
+        "y": 398,
+        "width": 312,
+        "height": 476
+      },
+      "sourceAnchor": {
+        "x": 554.5,
+        "y": 873
+      },
+      "renderMetrics": {
+        "baseWidth": 312,
+        "centerX": 231,
+        "baseY": 775,
+        "scaleRatioVsStage4": 1.484
+      },
+      "paste": {
+        "x": 76,
+        "y": 398
+      }
+    },
+    {
+      "stage": 3,
+      "path": "public/assets/buildings/worldTree-stages/worldTree-stage-3.png",
+      "sourceBox": {
+        "x": 756,
+        "y": 127,
+        "width": 354,
+        "height": 756
+      },
+      "sourceAnchor": {
+        "x": 932.5,
+        "y": 882
+      },
+      "renderMetrics": {
+        "baseWidth": 354,
+        "centerX": 231,
+        "baseY": 761,
+        "scaleRatioVsStage4": 1.3079
+      },
+      "paste": {
+        "x": 54,
+        "y": 118
+      }
+    },
+    {
+      "stage": 4,
+      "path": "public/assets/buildings/worldTree-stages/worldTree-stage-4.png",
+      "sourceBox": {
+        "x": 1179,
+        "y": 40,
+        "width": 463,
+        "height": 874
+      },
+      "sourceAnchor": {
+        "x": 1410.0,
+        "y": 913
+      },
+      "renderMetrics": {
+        "baseWidth": 463,
+        "centerX": 231,
+        "baseY": 727,
+        "scaleRatioVsStage4": 1.0
+      },
+      "paste": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ]
+}

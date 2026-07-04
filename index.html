@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>植物城 Demo</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <main class="shell">
+    <section class="topbar" aria-label="资源">
+      <div class="brand">
+        <strong>植物城 Demo</strong>
+        <span id="phaseText">母树苏醒</span>
+      </div>
+      <div class="topbar-right">
+        <div id="saveSystem" class="save-system">
+          <button type="button" class="save-toggle" data-save-action="toggle" aria-expanded="false" aria-controls="saveMenu">存档</button>
+          <div id="saveMenu" class="save-menu" hidden>
+            <section class="save-menu-section" aria-label="本地存档">
+              <strong>本地</strong>
+              <div class="save-actions">
+                <button type="button" data-save-action="quickSave">保存</button>
+                <button type="button" data-save-action="quickLoad">读取</button>
+              </div>
+            </section>
+            <section class="save-menu-section" aria-label="JSON 存档">
+              <strong>JSON</strong>
+              <div class="save-actions">
+                <button type="button" data-save-action="exportJson">导出</button>
+                <button type="button" data-save-action="importJson">读取</button>
+              </div>
+              <textarea id="saveJson" class="save-json" rows="5" spellcheck="false" aria-label="存档 JSON"></textarea>
+            </section>
+            <section class="save-menu-section" aria-label="默认存档">
+              <strong>默认档</strong>
+              <div class="save-presets">
+                <button type="button" data-default-save="seedlingCity">开局阶段</button>
+                <button type="button" data-default-save="matureCity">成熟城区</button>
+                <button type="button" data-default-save="worldTreeEve">游戏通关</button>
+              </div>
+            </section>
+          </div>
+        </div>
+        <label class="debug-toggle" title="测试用：资源无限，母树控制全图">
+          <input id="debugMode" type="checkbox" />
+          <span>Debug</span>
+        </label>
+        <div id="resources" class="resources"></div>
+      </div>
+    </section>
+
+    <section class="play-area">
+      <aside class="toolbar" aria-label="工具栏">
+        <button class="tool active" data-tool="inspect" title="查看建筑、地块与当前目标（F）">查看</button>
+        <button class="tool" data-tool="solar" title="基础阳光生产，高地附近产出 x1.5">日光花</button>
+        <button class="tool" data-tool="water" title="基础水分生产，水源 2 格内产出 x2.2">汲水根</button>
+        <button class="tool" data-tool="nutrient" title="把阳光和水分转化为养分，旧工业遗址上产出 x1.35">养分荚</button>
+        <button class="tool" data-tool="vine" title="把设施、晶塔和遗迹接入城市网络（E）">维管束</button>
+        <button class="tool" data-tool="spire" title="供养成长，扩大控制范围；专精后同类生产 x2">晶塔</button>
+        <button class="tool" data-tool="storage" title="接入网络后提高资源上限">存储站</button>
+        <button class="tool" data-tool="miner" title="种在矿化荒地上生产矿质">开矿花</button>
+        <button class="tool" data-tool="solarLens" title="神器：高地聚光，周围空地越多阳光越高">日冕透镜</button>
+        <button class="tool" data-tool="springBulb" title="神器：种在水面，让 21 x 21 范围视作水源附近">涌泉球茎</button>
+        <button class="tool" data-tool="myceliumLoom" title="神器：净化旧工业遗址，每格提高养分产出">菌丝织机</button>
+        <button class="tool" data-tool="chronoThorn" title="神器：供能后让半径 5 内生产 x1.5">时光荆棘</button>
+        <button class="tool" data-tool="worldTree" title="终局目标：全城供养到盛放">世界树</button>
+        <button class="tool danger" data-tool="remove" title="移除非核心设施（X）">移除</button>
+      </aside>
+
+      <div class="canvas-wrap">
+        <div id="game-root"></div>
+        <div id="toast" class="toast"></div>
+      </div>
+
+      <aside class="panel">
+        <h2 id="panelTitle">查看</h2>
+        <div id="panelBody" class="panel-body"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
